@@ -1,0 +1,32 @@
+name: Rename to index.html
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename file to index.html
+        run: |
+          git config user.name "yeinerimpresionismo"
+          git config user.email "yeinerimpresionismo@users.noreply.github.com"
+          git mv talleres-de-pintura-en-santa-marta.html index.html
+          git commit -m "Rename talleres-de-pintura-en-santa-marta.html to index.html"
+          git push
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
